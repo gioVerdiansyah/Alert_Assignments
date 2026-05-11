@@ -1,0 +1,35 @@
+{
+  "name": "bot-wa-class",
+  "version": "2.0.0",
+  "description": "WhatsApp Bot for managing college assignments — built with TypeScript, Bun, Baileys & Gemini AI",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "whatsapp-bot",
+    "baileys",
+    "gemini",
+    "typescript",
+    "bun"
+  ],
+  "author": "Verdi",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.9.0",
+    "baileys": "^7.0.0-rc.9",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "pino": "^10.3.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

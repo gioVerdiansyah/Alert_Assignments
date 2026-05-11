@@ -1,0 +1,26 @@
+services:
+  bot:
+    build: .
+    container_name: bot-wa-class
+    restart: unless-stopped
+    ports:
+      - "${PORT:-3000}:3000"
+    env_file:
+      - .env
+    volumes:
+      # Persist WhatsApp session agar tidak perlu scan QR ulang setiap restart
+      - ./auth_info_baileys:/app/auth_info_baileys
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000/"]
+      interval: 60s
+      timeout: 30s
+      retries: 5
+      start_period: 180s
+    deploy:
+      resources:
+        limits:
+          cpus: '1'
+          memory: 512M
+        reservations:
+          cpus: '0.5'
+          memory: 256M
