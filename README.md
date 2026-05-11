@@ -60,8 +60,8 @@ Bot WhatsApp otomatis untuk manajemen tugas kuliah — dibangun dengan **TypeScr
 ### 1. Clone & Setup Environment
 
 ```bash
-git clone https://github.com/username/bot-wa-class.git
-cd bot-wa-class
+git clone https://github.com/gioVerdiansyah/Alert_Assignments.git
+cd Alert_Assignments
 
 # Salin template env dan isi nilainya
 cp .env.example .env
